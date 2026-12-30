@@ -1,0 +1,60 @@
+﻿# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Generated model and prediction artifacts
+artifacts/models/*
+artifacts/predictions/*
+artifacts/logs/*
+*.pkl
+*.joblib
+*.onnx
+
+# Generated experiment outputs
+experiments/**
+
+# Private project data and local evaluation state
+data/raw_pdfs/
+data/ground_truth/
+data/splits/
+data/processed/page_text.jsonl
+data/processed/page_pair_features.csv
+data/processed/splits/
+artifacts/monitoring/
+artifacts/validation/
+artifacts/evaluation/stage9_test_results.json
+artifacts/evaluation/visit_segmentation_results.json
+artifacts/reports/*.xlsx
+artifacts/reports/stage*.json
+
+# Temporary and editor files
+*.tmp
+*.temp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local runtime logs
+*.log
